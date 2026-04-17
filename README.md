@@ -22,4 +22,4 @@ Este projeto faz parte de um estudo sobre Ciência de Dados, focado no processam
 O projeto inclui gráficos de distribuição e dispersão para entender como o clima afeta o uso de bicicletas na cidade.
 
 ## ✒️ Autor
-* **Seu Nome** - [Seu Link do LinkedIn ou Perfil GitHub]
+* **Matheus Raul** - (https://www.linkedin.com/in/matheus-raul-silvestresan/)
